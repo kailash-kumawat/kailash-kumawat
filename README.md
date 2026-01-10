@@ -1,22 +1,27 @@
 # Hi there, I'm Kailash 👋
 
-**Full-Stack Web Developer | MERN & SQL Enthusiast**
+**Full-Stack Web Developer | MERN | Backend & System Design Focused**
 
 ---
 
-🌟 I specialize in building scalable, performance-driven web applications using  
-**React, Node.js, Express.js, MongoDB, and MySQL**.  
-I focus on crafting intuitive user experiences backed by robust backend logic.
+I build **production-grade web applications** with a strong emphasis on  
+**scalable backend architecture, secure authentication, and real-world business logic**.
 
-💻 Currently sharpening my problem-solving skills through **DSA in C++**, and have developed projects like **WanderLust** — a full-stack travel app powered by **Node.js, Express.js, MongoDB, Cloudinary, and Lodash**.
+My core expertise lies in **Node.js, Express, React, MongoDB, PostgreSQL/MySQL**, and I enjoy working on systems involving  
+**JWT authentication, role-based access, payments, webhooks, cron jobs, and REST APIs**.
 
-🧠 Exploring the world of **AI & Machine Learning** with plans to build **PROJECT ISABELLA** — a smart AI assistant blending voice tech and automation.
+💻 Currently:
+- Building **Foodz** — a full-stack food ordering platform  
+  *(Backend MVP complete: Auth, Orders, Razorpay Payments, Webhooks, Cron Automation | Frontend in progress)*
+- Strengthening **DSA in C++** for strong problem-solving and interviews  
+- Improving **system design & API architecture** by building real products, not just demos
 
-🚀 I’m open to **internship and job opportunities** where I can grow, contribute, and create amazing things!
+🚀 Actively seeking **Internship / Junior Backend / Full-Stack Developer roles** where I can work on real systems, scale applications, and grow with a product-driven team.
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Tech Stack & Tools
+
 ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -24,33 +29,50 @@ I focus on crafting intuitive user experiences backed by robust backend logic.
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code)
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Working On
+
 - Data Structures & Algorithms (C++)
-- AI & Machine Learning (Python, Numpy, Pandas)
-- Smart Assistant Project (PROJECT ISABELLA)
+- Backend performance, security & scalability
+- Clean architecture & production-ready code practices
+- Advanced API design (pagination, filtering, rate-limiting, transactions)
 
 ---
 
-## 🌍 Projects
-- **WanderLust**: Full-stack travel listing app with CRUD operations, Cloudinary integration, and user authentication.  
-  _Tech Stack: Node.js, Express.js, MongoDB, EJS, Cloudinary, Lodash_
+## 🌍 Featured Projects
 
-- **PROJECT ISABELLA** (Coming Soon):  
-  Smart AI assistant blending voice commands, NLP, automation, and real-time decision-making.
+### 🍽️ Foodz — Full-Stack Food Ordering Platform (In Progress)
+Production-style system with real business workflows.
+
+**Backend MVP:**
+- Node.js, Express, Prisma, PostgreSQL  
+- JWT Auth with Refresh Tokens  
+- Razorpay Payment Gateway  
+- Secure Webhook Verification  
+- Order Lifecycle & Cron-based Automation  
+
+**Frontend:**
+- React (currently building user & admin interfaces)
+
+### ✈️ WanderLust — Travel Listing Platform
+Full-stack application with authentication, image uploads, and REST APIs.  
+_Tech: Node.js, Express, MongoDB, EJS, Cloudinary, Lodash_
 
 ---
 
-## 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kumawat-kailash369) 
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kumawatkai369@gmail.com)
+## 📫 Let’s Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kumawat-kailash369)  
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kumawatkai369@gmail.com)
 
 ---
 
-> _"Keep building. Keep learning. Keep growing."_ 🌱
+> _"Build systems, not just features."_ 🚀
