@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="270" viewBox="0 0 1280 270" role="img" aria-labelledby="title desc">
+  <title id="title">OTIUM — Leisure, a calmer mind</title>
+  <desc id="desc">A quiet abstract orbit motif with OTIUM's privacy-first personal reflection companion identity.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1425"/>
+      <stop offset="1" stop-color="#171a35"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a8fff"/>
+      <stop offset="1" stop-color="#6bd8d1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="270" rx="24" fill="url(#background)"/>
+  <path d="M0 246C240 195 360 304 590 249S970 205 1280 252" fill="none" stroke="#95a3c2" stroke-opacity=".12" stroke-width="1"/>
+  <circle cx="153" cy="135" r="76" fill="#111c32" stroke="#8a82ed" stroke-opacity=".42" stroke-width="1"/>
+  <circle cx="153" cy="135" r="56" fill="none" stroke="#72d3d0" stroke-opacity=".65" stroke-width="1.5"/>
+  <ellipse cx="153" cy="135" rx="92" ry="37" fill="none" stroke="url(#line)" stroke-width="2" transform="rotate(-31 153 135)"/>
+  <ellipse cx="153" cy="135" rx="92" ry="37" fill="none" stroke="#bcc4e0" stroke-opacity=".45" stroke-width="1" transform="rotate(45 153 135)"/>
+  <circle cx="78" cy="101" r="4" fill="#a79cff"/>
+  <circle cx="224" cy="173" r="4" fill="#73ddd3"/>
+  <path d="M151 107C169 118 172 138 153 156C134 139 136 119 151 107Z" fill="none" stroke="url(#line)" stroke-width="2"/>
+  <path d="M153 113V149" stroke="#c7cbe6" stroke-opacity=".8" stroke-width="1.4"/>
+  <text x="300" y="92" fill="#f5f5fb" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="650" letter-spacing="8">OTIUM</text>
+  <text x="304" y="132" fill="#c8cbe0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">Leisure — A calmer mind.</text>
+  <text x="304" y="178" fill="#9ca8c4" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="1.1">A PRIVACY-FIRST PERSONAL REFLECTION COMPANION</text>
+  <rect x="304" y="204" width="137" height="28" rx="14" fill="#282b4b" stroke="#9188ef" stroke-opacity=".7"/>
+  <text x="372" y="222" fill="#d8d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="middle" letter-spacing="1.4">IN DEVELOPMENT</text>
+  <text x="1196" y="232" fill="#7784a1" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" letter-spacing="1.2">CALM  ·  PRIVATE  ·  THOUGHTFUL</text>
+</svg>
