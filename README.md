@@ -1,78 +1,37 @@
-# Hi there, I'm Kailash 👋
+# Kailash Kumawat
 
-**Full-Stack Web Developer | MERN | Backend & System Design Focused**
+**Full Stack Developer · Founder of [OTIUM](https://github.com/kailash-kumawat/OTIUM)**
 
----
+I build web applications and focus on backend engineering, thoughtful system design, and reliable product behavior. I’m currently building OTIUM and strengthening my software engineering fundamentals.
 
-I build **production-grade web applications** with a strong emphasis on  
-**scalable backend architecture, secure authentication, and real-world business logic**.
+## About
 
-My core expertise lies in **Node.js, Express, React, MongoDB, PostgreSQL/MySQL**, and I enjoy working on systems involving  
-**JWT authentication, role-based access, payments, webhooks, cron jobs, and REST APIs**.
+OTIUM is a privacy-first personal reflection companion in development. Its name draws inspiration from the Latin *otium*—leisure, contemplation, and thoughtful reflection—and its product philosophy is captured by **“Leisure — A calmer mind.”** The backend account and Entry APIs are implemented; the frontend writing experience and AI processing are still under development.
 
-💻 Currently:
-- Building **Foodz** — a full-stack food ordering platform  
-  *(Backend MVP complete: Auth, Orders, Razorpay Payments, Webhooks, Cron Automation | Frontend in progress)*
-- Strengthening **DSA in C++** for strong problem-solving and interviews  
-- Improving **system design & API architecture** by building real products, not just demos
+## Technical interests
 
-🚀 Actively seeking **Internship / Junior Backend / Full-Stack Developer roles** where I can work on real systems, scale applications, and grow with a product-driven team.
+Technologies I have used in projects or am actively exploring:
 
----
+- **Languages:** JavaScript, HTML, CSS; C++ for DSA practice
+- **Web:** React, Node.js, Express, EJS
+- **Data:** PostgreSQL, MongoDB, Prisma, Mongoose
+- **Backend:** REST APIs, authentication, payment and webhook flows, background jobs
+- **AI/ML exploration:** document retrieval and RAG with LangChain, Pinecone, Hugging Face embeddings, and Groq
 
-## 🛠️ Tech Stack & Tools
+## Featured projects
 
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code)
+- **[OTIUM](https://github.com/kailash-kumawat/OTIUM)** — Privacy-first personal reflection companion. Backend authentication and Entry APIs are implemented; the browser experience and AI worker remain in development.
+- **[Foodz](https://github.com/kailash-kumawat/Foodz)** — Food-ordering project with a backend MVP for accounts, restaurant and order workflows, Razorpay payments, webhook handling, and automated order updates. Frontend work is in progress.
+- **[WanderLust](https://github.com/kailash-kumawat/WanderLust)** — Travel listing application built with Express, MongoDB, and EJS, with listing CRUD, reviews, authentication, and Cloudinary image uploads.
+- **[Company RAG System](https://github.com/kailash-kumawat/Company-RAG-System)** — RAG prototype for PDF ingestion, text chunking, vector search, and question answering with LangChain, Pinecone, Hugging Face embeddings, and Groq.
 
----
+## Currently learning
 
-## 📚 Currently Working On
+- Data structures and algorithms in C++
+- Backend engineering, API design, and system design
+- Applied AI/ML concepts through small projects and experiments
 
-- Data Structures & Algorithms (C++)
-- Backend performance, security & scalability
-- Clean architecture & production-ready code practices
-- Advanced API design (pagination, filtering, rate-limiting, transactions)
+## Connect
 
----
-
-## 🌍 Featured Projects
-
-### 🍽️ Foodz — Full-Stack Food Ordering Platform (In Progress)
-Production-style system with real business workflows.
-
-**Backend MVP:**
-- Node.js, Express, Prisma, PostgreSQL  
-- JWT Auth with Refresh Tokens  
-- Razorpay Payment Gateway  
-- Secure Webhook Verification  
-- Order Lifecycle & Cron-based Automation  
-
-**Frontend:**
-- React (currently building user & admin interfaces)
-
-### ✈️ WanderLust — Travel Listing Platform
-Full-stack application with authentication, image uploads, and REST APIs.  
-_Tech: Node.js, Express, MongoDB, EJS, Cloudinary, Lodash_
-
----
-
-## 📫 Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kumawat-kailash369)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kumawatkai369@gmail.com)
-
----
-
-> _"Build systems, not just features."_ 🚀
+- [GitHub](https://github.com/kailash-kumawat)
+- [LinkedIn](https://www.linkedin.com/in/kumawat-kailash369)
